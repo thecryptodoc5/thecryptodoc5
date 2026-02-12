@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TradeBridge Global | Verified Importer & Exporter Network</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="logo">TradeBridge <span>Global</span></div>
+        <button id="openBilling" class="btn btn-primary">Start Membership</button>
+      </nav>
+      <section class="hero-content container">
+        <p class="eyebrow">Built for high-trust global trade</p>
+        <h1>One trusted platform for garments, food, granite, and more.</h1>
+        <p class="subtitle">
+          Connect with verified importers and exporters worldwide through a subscription-based
+          platform focused on audited leads, compliance checks, and clean user experience.
+        </p>
+        <div class="hero-cta">
+          <button id="exploreLeads" class="btn btn-primary">Explore Verified Leads</button>
+          <button id="scrollHow" class="btn btn-ghost">How we verify</button>
+        </div>
+        <ul class="quick-stats">
+          <li><strong>12,800+</strong><span>active members</span></li>
+          <li><strong>94%</strong><span>lead response rate</span></li>
+          <li><strong>72h</strong><span>max re-validation cycle</span></li>
+        </ul>
+      </section>
+    </header>
+
+    <main>
+      <section class="container section" id="verification">
+        <div class="section-heading">
+          <p class="eyebrow">Lead integrity engine</p>
+          <h2>Every lead goes through a multi-step legitimacy process.</h2>
+        </div>
+        <div class="verification-grid">
+          <article class="card">
+            <h3>Business Identity Check</h3>
+            <p>We validate company registration records and legal entity status.</p>
+          </article>
+          <article class="card">
+            <h3>Trade Document Screening</h3>
+            <p>Shipping documents, tax certificates, and origin records are cross-verified.</p>
+          </article>
+          <article class="card">
+            <h3>Continuous Monitoring</h3>
+            <p>Risk signals and account history trigger regular re-reviews every 72 hours.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section marketplace" id="marketplace">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Lead marketplace</p>
+            <h2>Find audited buyers and suppliers by industry and region.</h2>
+          </div>
+          <div class="filters">
+            <label>
+              Industry
+              <select id="industryFilter">
+                <option value="all">All</option>
+                <option value="Garments">Garments</option>
+                <option value="Food">Food</option>
+                <option value="Granite">Granite</option>
+                <option value="Agri">Agri</option>
+              </select>
+            </label>
+            <label>
+              Region
+              <select id="regionFilter">
+                <option value="all">All</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Middle East">Middle East</option>
+                <option value="Africa">Africa</option>
+                <option value="North America">North America</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="leadGrid" class="lead-grid"></div>
+      </section>
+
+      <section class="section pricing">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Simple monthly subscription</p>
+            <h2>Predictable pricing for active global traders.</h2>
+          </div>
+          <div class="pricing-card card">
+            <h3>Professional Membership</h3>
+            <p class="price">$99<span>/month</span></p>
+            <ul>
+              <li>Unlimited verified lead access</li>
+              <li>Background-check status dashboard</li>
+              <li>Priority dispute and fraud assistance</li>
+              <li>Direct secure messaging with prospects</li>
+            </ul>
+            <button id="openBilling2" class="btn btn-primary">Subscribe Monthly</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="billingDialog">
+      <form method="dialog" class="dialog-content" id="billingForm">
+        <h3>Activate your membership</h3>
+        <p>Start with a 14-day money-back guarantee. Billing starts at $99/month.</p>
+        <label>
+          Company Name
+          <input name="company" type="text" required />
+        </label>
+        <label>
+          Work Email
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          Primary Sector
+          <select name="sector" required>
+            <option value="">Select sector</option>
+            <option>Garments</option>
+            <option>Food</option>
+            <option>Granite</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <div class="dialog-actions">
+          <button value="cancel" class="btn btn-ghost" type="submit">Cancel</button>
+          <button class="btn btn-primary" type="submit">Continue to Secure Checkout</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
